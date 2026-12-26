@@ -1,0 +1,13 @@
+Tresor Browser dùng các thành phần sau. Giấy phép đầy đủ nằm trong từng thư mục của bản tải về.
+
+uBlock Origin Lite 2026.1223.54, GPLv3 (thư mục ublock)
+  Mã nguồn: https://github.com/uBlockOrigin/uBOL-home và https://github.com/gorhill/uBlock
+  Thay đổi: bật sẵn bốn bộ lọc (vie-1, annoyances-overlays, annoyances-notifications, annoyances-cookies) và đổi số phiên bản trong manifest.json.
+  Bản Android dùng danh sách tên miền rút ra từ các bộ lọc này.
+pdf.js 6.5.438, Apache 2.0 (thư mục pdf): https://github.com/mozilla/pdf.js
+Tor, giấy phép BSD 3 điều khoản (vpn/LICENSE-tor.txt): https://www.torproject.org
+  Tresor Browser không thuộc và không được The Tor Project bảo trợ.
+wireproxy 1.1.3, ISC (vpn/LICENSE-wireproxy.txt): https://github.com/windtf/wireproxy
+Dữ liệu vị trí IP: IPFire Location, CC BY-SA 4.0, đã rút gọn: https://www.ipfire.org/location
+Phông Be Vietnam Pro, SIL Open Font License 1.1
+Microsoft WebView2, Microsoft.Data.Sqlite (MIT), SQLitePCLRaw (Apache 2.0)

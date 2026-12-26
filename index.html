@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Tresor Browser</title>
+<meta name="description" content="Trình duyệt miễn phí cho người học: tô sáng ngay trên trang web, biến thành thẻ ôn và được nhắc ôn lại đúng lúc.">
+<meta property="og:title" content="Tresor Browser"><meta property="og:description" content="Đọc, tô sáng, rồi nhớ lâu."><meta property="og:image" content="logo.png">
+<link rel="icon" href="logo.svg">
+<style>
+@font-face{font-family:BVN;src:url(BeVietnamPro-Regular.ttf);font-display:swap}
+@font-face{font-family:BVN;font-weight:600;src:url(BeVietnamPro-SemiBold.ttf);font-display:swap}
+:root{--deep:#0F4F4C;--gold:#FFC233;--ink:#17302F}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 BVN,system-ui,sans-serif;overflow-x:clip}
+section,footer{padding:clamp(40px,6vw,88px) max(5vw,16px)}
+section>div,footer>div{max-width:1160px;margin:auto}
+h1,h2{line-height:1.1;margin:0 0 .5em;text-wrap:balance}h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(27px,3.4vw,38px)}h3{font-size:19px;margin:0 0 4px}
+p{margin:0 0 1em;max-width:62ch}img{max-width:100%;height:auto;display:block}a{color:inherit}
+.top{background:var(--deep);color:#fff;padding-bottom:0;overflow:hidden}
+.name{display:flex;align-items:center;gap:12px;font-weight:600;margin-bottom:clamp(28px,4vw,56px)}
+.get{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 12px}
+.get a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:12px;background:var(--gold);color:var(--ink);font-weight:600;text-decoration:none}
+.get a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.top small{opacity:.85}.top img.shot{margin-top:clamp(32px,4vw,56px);border-radius:14px 14px 0 0;width:100%}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(28px,5vw,72px);align-items:center}
+.two img{border-radius:22px;max-height:640px;width:auto;margin:auto}
+.gold{background:var(--gold)}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 40px;margin-top:32px}.list p{margin:0}
+details{border-top:1px solid #17302f33;padding:16px 0}summary{cursor:pointer;font-weight:600;min-height:28px}details p{margin:12px 0 0}code{overflow-wrap:anywhere;font-size:14px}
+footer{background:var(--deep);color:#fff;font-size:15px}footer a{margin-right:20px}
+</style>
+<section class="top"><div>
+<div class="name"><img src="logo.svg" width="48" height="48" alt=""> Tresor Browser</div>
+<h1>Đọc, tô sáng, rồi nhớ lâu.</h1>
+<p>Trình duyệt miễn phí cho người học và nghiên cứu. Tô sáng một câu ngay trên trang web, biến nó thành thẻ ôn, và được nhắc ôn lại trước khi quên.</p>
+<div class="get"><a href="TresorBrowser-Windows.zip" data-file>Tải cho Windows</a><a href="TresorBrowser.apk" data-file>Tải cho Android</a></div>
+<small>Windows 10, 11 (64-bit). Android 8 trở lên. Không cần tài khoản.</small>
+<img class="shot" src="anh-windows.png" width="2100" height="1320" alt="Tresor Browser trên Windows: một câu trong bài Quang hợp được tô sáng, ghi chú hiện ở bên phải">
+</div></section>
+<section><div class="two"><img src="anh-to-sang.png" width="1080" height="1920" loading="lazy" alt="Đoạn được tô sáng trên điện thoại"><div>
+<h2>Ghi chú nằm ngay trên trang</h2>
+<p>Đoạn bạn tô vẫn ở đó khi bạn mở lại trang. Viết thêm điều bạn hiểu, hoặc che một từ để tự kiểm tra ngay tại chỗ đang đọc.</p>
+<h2 style="margin-top:1.4em">Ôn đúng lúc sắp quên</h2>
+<p>Mỗi thẻ có lịch riêng, tính theo bạn nhớ tốt hay kém. Điện thoại và máy tính dùng chung ghi chú qua một file mã hóa trong Google Drive hoặc OneDrive của bạn.</p>
+</div><img src="anh-on-the.png" width="1080" height="1920" loading="lazy" alt="Ôn thẻ: Quang hợp là gì, với bốn mức quên, khó, nhớ, dễ"></div></section>
+<section class="gold"><div><h2>Có gì khác</h2><div class="list">
+<div><h3>Bàn nghiên cứu</h3><p>Tìm bài báo, tô sáng PDF, tạo trích dẫn, so bài của bạn với bài đang đọc. Chỉ có trên Windows.</p></div>
+<div><h3>Chặn quảng cáo sẵn</h3><p>Chặn quảng cáo và phần lớn trình theo dõi. Tắt được cho từng trang nếu trang bị lỗi.</p></div>
+<div><h3>Tab gọn, tự ngủ</h3><p>Gom nhóm, ghim, chia đôi màn hình. Tab không dùng tự ngủ để đỡ tốn bộ nhớ. Chỉ có trên Windows.</p></div>
+<div><h3>Dữ liệu ở máy bạn</h3><p>Không tài khoản, không máy chủ, không theo dõi. Chúng tôi không nhận được ghi chú hay lịch sử của bạn.</p></div>
+</div></div></section>
+<section><div><h2>Cài đặt</h2>
+<details open><summary>Windows</summary><p>Giải nén file ZIP vào một thư mục cố định, rồi mở <b>TresorBrowser.exe</b>. Ứng dụng chưa có chữ ký số nên Windows có thể hiện màn hình cảnh báo xanh. Chỉ tiếp tục (<b>More info</b>, rồi <b>Run anyway</b>) khi bạn tải file từ chính trang này.</p></details>
+<details><summary>Android</summary><p>Mở file APK vừa tải và cho phép trình duyệt cài ứng dụng khi điện thoại hỏi. Google đang siết việc cài ứng dụng ngoài CH Play, nên điện thoại có thể hỏi thêm vài bước.</p></details>
+<details><summary>Kiểm tra file tải về</summary><p>So mã SHA-256 của file với danh sách dưới đây.</p><p><code id="ma">Chưa có mã.</code></p></details>
+</div></section>
+<footer><div><p><a href="rieng-tu.html">Chính sách riêng tư</a><a href="giay-phep.txt">Giấy phép các thành phần</a></p>
+<p>Tresor Browser là dự án độc lập, không thuộc và không được The Tor Project bảo trợ.</p></div></footer>
+<script>
+{ // Trên GitHub Pages, file tải nằm ở mục Releases của chính kho đó; ở nơi khác thì nằm cạnh trang này.
+  const owner = location.hostname.match(/^([a-z0-9-]+)\.github\.io$/i)?.[1], repo = location.pathname.split('/')[1];
+  if (owner && repo) for (const a of document.querySelectorAll('[data-file]')) a.href = `https://github.com/${owner}/${repo}/releases/latest/download/${a.getAttribute('href')}`;
+  fetch('ma-sha256.txt').then(r => r.ok ? r.text() : Promise.reject()).then(t => { const e = document.getElementById('ma'); e.style.whiteSpace = 'pre-wrap'; e.textContent = t.trim(); }).catch(() => {});
+}
+</script>
+</html>
