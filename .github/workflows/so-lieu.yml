@@ -1,0 +1,19 @@
+# Mỗi đêm ghi lại các con số của GitHub Releases, vì GitHub chỉ cho biết tổng tới lúc hỏi. Trang admin đọc file này để vẽ theo ngày.
+name: Ghi số liệu mỗi ngày
+on:
+  schedule: [{ cron: '7 17 * * *' }] # 0:07 giờ Việt Nam
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  ghi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir -p so-lieu; f=so-lieu/lich-su.json; [ -s $f ] || echo '[]' > $f
+          day=$(TZ=Asia/Ho_Chi_Minh date -d '12 hours ago' +%F)
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" | jq -s 'add | [.[] | .tag_name as $t | .assets[] | {key: ($t + "/" + .name), value: .download_count}] | from_entries' > nay.json
+          jq -c --arg d "$day" --slurpfile c nay.json 'map(select(.d != $d)) + [{d: $d, c: $c[0]}]' $f > moi.json && mv moi.json $f; rm nay.json
+          git config user.name github-actions; git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add $f; git diff --cached --quiet || { git commit -qm "Số liệu $day"; git pull -q --rebase; git push -q; }
