@@ -1,2 +1,2 @@
-9b0cff907805b678349ea110036ddd249b5d5999f3fa8b133bdb012f5094e920  TresorBrowser-Windows.zip
+fae27b95b9d18935a64c8fe3c971e3512ec47819c1c6fbce17c349a63509e2d0  TresorBrowser-Windows.zip
 b29b7115a2a432bdb9d32bfeb296cb00cc20f4d5ee3db643eed72dbd25b5cadb  TresorBrowser.apk
